@@ -1,0 +1,178 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SULTANSTAKES BOT</title>
+<style>
+*{box-sizing:border-box}
+body{
+margin:0;
+padding:22px 15px;
+font-family:Arial,sans-serif;
+background:radial-gradient(ellipse at top,#29132d,#090609 75%);
+color:#fff;
+min-height:100vh;
+}
+.card{
+max-width:620px;
+margin:auto;
+background:#151015;
+border:1px solid #73532f;
+border-radius:25px;
+overflow:hidden;
+box-shadow:0 15px 50px #0008;
+}
+.hero{
+width:100%;
+height:auto;
+display:block;
+}
+.content{
+padding:24px 18px;
+text-align:center;
+}
+h1{
+font-size:26px;
+margin:0 0 16px;
+}
+.gold{color:#e4b968}
+.status{
+display:inline-block;
+border:1px solid #79562d;
+border-radius:30px;
+padding:10px 20px;
+background:#302018;
+color:#e4b968;
+font-size:14px;
+}
+h2{
+font-size:24px;
+margin:24px 0 12px;
+}
+p{
+color:#c8c0c8;
+font-size:16px;
+line-height:1.9;
+}
+.steps{
+background:#ffffff05;
+border:1px solid #ffffff12;
+border-radius:20px;
+padding:18px;
+margin:22px 0;
+text-align:right;
+}
+.step{
+display:flex;
+align-items:center;
+gap:12px;
+margin:14px 0;
+font-size:15px;
+line-height:1.7;
+}
+.num{
+display:inline-flex;
+align-items:center;
+justify-content:center;
+width:30px;
+height:30px;
+flex-shrink:0;
+border-radius:50%;
+background:#49331d;
+color:#e4b968;
+font-weight:bold;
+}
+.main{
+display:block;
+background:linear-gradient(135deg,#efd28c,#b48739);
+color:#201308;
+padding:22px 12px;
+border-radius:17px;
+font-size:18px;
+font-weight:bold;
+text-decoration:none;
+box-shadow:0 0 25px #c99b3433;
+}
+.copy{
+margin:18px 0;
+padding:12px 22px;
+background:transparent;
+border:1px solid #68543a;
+border-radius:12px;
+color:#ddd;
+font-size:15px;
+cursor:pointer;
+}
+footer{
+color:#928892;
+font-size:12px;
+line-height:1.9;
+}
+</style>
+</head>
+<body>
+<main class="card">
+
+<img class="hero" src="IMG_20261119_111119_334.jpg" alt="SultanStakes">
+
+<div class="content">
+
+<h1 dir="ltr">SULTANSTAKES <span class="gold">BOT</span></h1>
+
+<div class="status">رابط البوت الرسمي</div>
+
+<h2>انتقل إلى بوت السلطان الرسمي</h2>
+
+<p>اضغط على الزر أدناه للانتقال مباشرةً إلى تيليغرام.</p>
+
+<div class="steps">
+<div class="step">
+<span class="num">1</span>
+اضغط على زر فتح البوت بالأسفل
+</div>
+<div class="step">
+<span class="num">2</span>
+اضغط «ابدأ / Start» داخل تيليغرام
+</div>
+<div class="step">
+<span class="num">3</span>
+تابع الخطوات داخل البوت
+</div>
+</div>
+
+<a class="main" href="https://t.me/SultanStakes_Pro_Bot">
+اضغط هنا لفتح البوت عبر تيليغرام
+</a>
+
+<button class="copy" onclick="copyLink(this)">
+نسخ رابط البوت
+</button>
+
+<footer>
+تحويل مباشر إلى تيليغرام<br>
++18 | العب بمسؤولية<br>
+جميع الحقوق محفوظة<br>
+© SULTANSTAKES BOT 2026
+</footer>
+
+</div>
+</main>
+
+<script>
+async function copyLink(btn){
+const link="https://t.me/SultanStakes_Pro_Bot";
+try{
+await navigator.clipboard.writeText(link);
+btn.textContent="تم نسخ الرابط ✓";
+setTimeout(()=>{
+btn.textContent="نسخ رابط البوت";
+},2500);
+}catch(e){
+prompt("انسخ الرابط",link);
+}
+}
+</script>
+</body>
+</html>
